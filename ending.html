@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday ❤️</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+<section class="ending">
+
+    <canvas id="confetti"></canvas>
+
+    <div class="ending-gallery">
+
+        <!--kiri-->
+        <div class="photo-stack photo-left">
+
+            <img src="assets/images/memory1.jpg">
+            <img src="assets/images/memory2.jpg">
+            <img src="assets/images/memory3.jpg">
+            <img src="assets/images/memory4.jpg">
+
+        </div>
+
+        <!--kanan-->
+        <div class="photo-stack photo-right">
+
+            <img src="assets/images/memory5.jpg">
+            <img src="assets/images/memory6.jpg">
+            <img src="assets/images/memory7.jpg">
+            <img src="assets/images/memory8.jpg">
+            
+        </div>
+
+    </div>
+
+    <div class="ending-card">
+
+        <h1>🎉 Happy Birthday 🎉</h1>
+
+        <h2>Andini Juliana Putri ❤️</h2>
+
+        <p>
+
+            Terima kasih sudah menjadi bagian
+            terindah dalam hidup aku.
+
+            Semoga dengan bertambahnya usia kamu hari ini
+            menjadi awal dari semua kebahagiaan kamu.
+
+            Aku akan selalu ada buat kamu sayang.
+
+            ❤️
+
+            I Love You Forever.
+
+        </p>
+
+        <button onclick="restartJourney()">
+
+            Replay Our Journey 🔄
+
+        </button>
+
+    </div>
+
+</section>
+
+<audio id="bgMusic" loop>
+
+    <source
+        src="assets/music/lagu.mp3"
+        type="audio/mp3">
+
+</audio>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<script>
+
+confetti({
+
+    particleCount:250,
+
+    spread:180,
+
+    origin:{
+        y:0.6
+    }
+
+});
+
+</script>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1095 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Poppins,sans-serif;
+
+    background:#071A2F;
+
+    overflow-x:hidden;
+    overflow-y: auto;
+
+    opacity:0;
+
+    animation: fadeIn .8s ease forwards;
+}
+
+/* Background */
+
+.opening{
+
+    position: fixed;
+    inset:0;
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:linear-gradient(
+    180deg,
+    #071A2F,
+    #0B2742,
+    #071A2F);
+
+    z-index:9999;
+
+}
+
+/* Glass */
+
+.glass{
+
+    width:90%;
+    max-width:420px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+
+    padding:50px 35px;
+
+    text-align:center;
+
+    color:white;
+
+    z-index:5;
+
+    box-shadow:
+    0 0 30px rgba(0,200,255,.15);
+
+}
+
+.small{
+
+    letter-spacing:2px;
+
+    color:#9fdcff;
+
+    margin-bottom:15px;
+
+}
+
+h1{
+
+    font-size:48px;
+
+    font-family:"Playfair Display",serif;
+
+}
+
+h2{
+
+    margin-top:15px;
+
+    color:#00C8FF;
+
+    font-weight:500;
+
+}
+
+button{
+
+    margin-top:40px;
+
+    border:none;
+
+    cursor:pointer;
+
+    border-radius:50px;
+
+    padding:15px 35px;
+
+    font-size:16px;
+
+    color:white;
+
+    background:linear-gradient(
+    45deg,
+    #00C8FF,
+    #1D8FFF);
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 10px 25px
+    rgba(0,200,255,.4);
+
+}
+
+/* =======================
+      COVER
+======================= */
+
+.hidden{
+
+    display:none;
+
+}
+
+.cover{
+
+    position: fixed;
+    inset:0;
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:
+    radial-gradient(circle at top,#123c66,#071A2F);
+
+    color:white;
+
+    z-index:9998;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.2),
+    rgba(0,0,0,.4));
+
+}
+
+.cover-content{
+
+    z-index:2;
+
+    text-align:center;
+
+    width:min(90%,550px);
+
+    margin: auto;
+
+}
+
+.cover h1{
+
+    font-size:50px;
+
+    margin-bottom:15px;
+
+    color:#00C8FF;
+
+}
+
+.cover p{
+
+    color:#d9f4ff;
+
+    margin-bottom:35px;
+
+}
+
+.polaroid{
+
+    width:min(260px,80vw);
+
+    margin:auto;
+
+    padding:12px;
+
+    background:white;
+
+    border-radius:8px;
+
+    transform:rotate(-4deg);
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.5);
+
+    animation:float 3s ease-in-out infinite;
+
+}
+
+.polaroid img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:5px;
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:
+        translateY(0)
+        rotate(-4deg);
+
+    }
+
+    50%{
+
+        transform:
+        translateY(-15px)
+        rotate(-2deg);
+
+    }
+
+    100%{
+
+        transform:
+        translateY(0)
+        rotate(-4deg);
+
+    }
+
+}
+
+#storyBtn{
+
+    margin-top:40px;
+
+}
+
+/* =======================
+   JOURNEY
+======================= */
+
+.journey{
+
+    background:#071A2F;
+
+    min-height:100vh;
+
+    padding:100px 20px;
+
+    color:white;
+
+}
+
+.journey-title{
+
+    text-align:center;
+
+    margin-bottom:80px;
+
+}
+
+.journey-title h1{
+
+    color:#00C8FF;
+
+    font-size:45px;
+
+}
+
+.journey-title p{
+
+    color:#ccefff;
+
+    margin-top:15px;
+
+}
+
+.timeline{
+
+    position:relative;
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    top:0;
+
+    width:4px;
+
+    height:100%;
+
+    background:#00C8FF;
+
+    transform:translateX(-50%);
+
+}
+
+.memory{
+
+    width:50%;
+
+    padding:25px;
+
+    position:relative;
+
+}
+
+.left{
+
+    left:0;
+
+}
+
+.right{
+
+    left:50%;
+
+}
+
+.memory-card{
+
+    background:#102B46;
+
+    border-radius:25px;
+
+    padding:20px;
+
+    margin-left:50px;
+
+    max-width:380px;
+
+    transition:.4s;
+
+    box-shadow:0 0 25px rgba(0,200,255,.15);
+
+}
+
+.memory-card img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    margin-bottom:15px;
+
+}
+
+.memory-card h2{
+
+    color:#00C8FF;
+
+    margin-bottom:10px;
+
+}
+
+.memory-card p{
+
+    line-height:1.7;
+
+}
+
+/* ==========================
+        LETTER
+========================== */
+
+.letter{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#071A2F;
+
+    color:white;
+
+    padding:60px 20px   ;
+
+}
+
+.letter-container{
+
+    width:90%;
+
+    max-width:700px;
+
+    text-align:center;
+
+}
+
+.envelope{
+
+    font-size:90px;
+
+    margin-bottom:30px;
+
+    animation:float 2s ease-in-out infinite;
+
+}
+
+.letter-paper{
+
+    width:100%;
+
+    max-width:700px;
+
+    background:white;
+
+    color:#222;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+}
+
+.letter-paper h1{
+
+    margin-bottom:25px;
+
+    color:#00AEEF;
+
+}
+
+.letter-paper p{
+
+    line-height:2;
+
+    text-align:justify;
+
+    font-size:18px;
+
+    white-space:pre-line;
+
+}
+
+/* ==========================
+        GALLERY
+========================== */
+
+.gallery{
+
+    min-height:100vh;
+
+    background:#071A2F;
+
+    color:white;
+
+    padding:80px 20px;
+
+}
+
+.gallery-title{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.gallery-title h1{
+
+    color:#00C8FF;
+
+    margin-bottom:15px;
+
+}
+
+.gallery-grid{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.photo{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:10px;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.photo img{
+
+    width:100%;
+
+    height:350px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+    display:block;
+
+}
+
+.photo:hover{
+
+    transform:scale(1.05);
+
+}
+
+.next-section{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:60px;
+
+}
+
+/* ==========================
+        SURPRISE
+========================== */
+
+.surprise{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#071A2F;
+
+    color:white;
+
+    padding:30px;
+
+}
+
+.surprise-box{
+
+    width:min(90%,500px);
+
+    text-align:center;
+
+    background:#102B46;
+
+    padding:50px;
+
+    border-radius:30px;
+
+    box-shadow:0 0 40px rgba(0,200,255,.2);
+
+}
+
+.surprise-box h1{
+
+    font-size:90px;
+
+    margin-bottom:20px;
+
+}
+
+.surprise-box h2{
+
+    color:#00C8FF;
+
+    margin-bottom:20px;
+
+}
+
+.surprise-box p{
+
+    color:#d8ecff;
+
+    margin-bottom:40px;
+
+}
+
+/* ==========================
+        ENDING
+========================== */
+
+.ending{
+
+    min-height:100vh;
+
+    position:relative;
+
+    padding:0;
+
+    background:#071A2F;
+
+    overflow:hidden;
+
+}
+
+.ending-card{
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%, -50%);
+
+    z-index:10;
+
+    width:100%;
+    max-width:760px;
+
+    padding:55px 45px;
+
+    background:white;
+
+    border-radius:28px;
+
+    text-align:center;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.35);
+
+}
+
+.ending-card h1{
+
+    color:#00AEEF;
+
+    margin-bottom:20px;
+
+}
+
+.ending-card h2{
+
+    margin-bottom:30px;
+
+}
+
+.ending-card p{
+
+    color:#333;
+
+    font-size:20px;
+
+    line-height:2;
+
+    text-align:center;
+
+    max-width:560px;
+
+    margin:0 auto 18px;
+
+}
+
+.ending-gallery{
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:1;
+
+}
+
+/* ==========================
+      PHOTO COLLAGE
+========================== */
+
+.photo-stack{
+    width:230px;
+    height:600px;
+    position:absolute;
+}
+
+.photo-stack img{
+    position:absolute;
+
+    width:160px;
+    height:160px;
+
+    object-fit:cover;
+
+    border:8px solid white;
+    border-radius:10px;
+
+    background:white;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+    transition:.3s;
+}
+
+.photo-stack img:hover{
+    transform:scale(1.08) rotate(0deg)!important;
+}
+
+/* kiri */
+
+.photo-left{
+
+    position:absolute;
+
+    left:40px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:220px;
+
+    height:520px;
+
+}
+
+.photo-left img:nth-child(1){
+
+    top:0;
+    left:20px;
+
+    transform:rotate(-15deg);
+
+}
+
+.photo-left img:nth-child(2){
+
+    top:140px;
+    left:60px;
+
+    transform:rotate(10deg);
+
+}
+
+.photo-left img:nth-child(3){
+
+    top:300px;
+    left:0;
+
+    transform:rotate(-8deg);
+
+}
+
+.photo-left img:nth-child(4){
+
+    top:450px;
+    left:70px;
+
+    transform:rotate(15deg);
+
+}
+
+/* kanan */
+
+.photo-right{
+
+    position:absolute;
+
+    right:50px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:220px;
+
+    height:520px;
+
+}
+
+.photo-right img:nth-child(1){
+
+    top:0;
+    right:20px;
+
+    transform:rotate(15deg);
+
+}
+
+.photo-right img:nth-child(2){
+
+    top:150px;
+    right:60px;
+
+    transform:rotate(-12deg);
+
+}
+
+.photo-right img:nth-child(3){
+
+    top:310px;
+    right:0;
+
+    transform:rotate(10deg);
+
+}
+
+.photo-right img:nth-child(4){
+
+    top:460px;
+    right:60px;
+
+    transform:rotate(-15deg);
+
+}
+
+.ending-card{
+    width:100%;
+    max-width:700px;
+    z-index:2;
+}
+
+@keyframes floatPhoto{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+/* ==========================
+      RESPONSIVE
+========================== */
+
+@media (max-width:768px){
+
+    h1{
+        font-size:36px;
+    }
+
+    h2{
+        font-size:24px;
+    }
+
+    button{
+        width:90%;
+        max-width:300px;
+    }
+
+    .glass{
+        width:95%;
+        padding:35px 25px;
+    }
+
+    .cover-content{
+        width:95%;
+    }
+
+    .polaroid{
+        width:85%;
+        max-width:280px;
+        padding:8px;
+        margin:25px auto;
+    }
+
+    .polaroid img{
+        width:100%;
+        height:clamp(250px, 55vw, 340px);
+        object-fit:cover;
+    }
+
+    .journey{
+        padding:70px 15px;
+    }
+
+    .journey-title{
+        margin-bottom:50px;
+    }
+
+    .journey-title h1{
+        font-size:24px;
+        line-height:1.2;
+    }
+
+    .timeline::before{
+        display:none;
+    }
+
+    .memory{
+        width:100%;
+        left:0!important;
+        padding:15px 0;
+        margin-bottom:30px;
+    }
+
+    .memory-card{
+        margin:0 auto;
+        max-width:100%;
+    }
+
+    .memory-card img{
+        height:220px;
+    }
+
+    .letter{
+        padding:60px 15px;
+    }
+
+    .letter-paper{
+        padding:25px;
+    }
+
+    .letter-paper p{
+        font-size:16px;
+        line-height:1.8;
+    }
+
+    .gallery-grid{
+        grid-template-columns:1fr;
+    }
+
+    .photo img{
+        height:260px;
+    }
+
+    .surprise-box{
+        padding:35px 25px;
+    }
+
+    .surprise-box h1{
+        font-size:70px;
+    }
+
+    .ending-card{
+        padding:35px 20px;
+    }
+
+    .ending-card p{
+        font-size:17px;
+    }
+
+    /* collage disembunyikan di HP */
+
+.photo-stack{
+    display:none;
+}
+
+.ending-card{
+    width:95%;
+    max-width:420px;
+    margin:auto;
+}
+
+}
+
+/* ==========================
+      FADE TRANSITION
+========================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+#lightbox{
+
+    display:none;
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.9);
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+#lightbox img{
+
+    max-width:90%;
+
+    max-height:90%;
+
+    border-radius:15px;
+
+}
+
+#closeLightbox{
+
+    position:absolute;
+
+    top:20px;
+
+    right:30px;
+
+    font-size:50px;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+/* Paksa semua section hidden benar-benar hilang */
+.hidden{
+    display:none !important;
+}
